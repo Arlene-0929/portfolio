@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UI/UX Portfolio — Arlene</title>
+    <meta name="description"
+        content="UI/UX Developer portfolio: About, Experience, Projects, Contact. Responsive single-file template with HTML, CSS and JS." />
+
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <a class="brand" href="#home" aria-label="Go to home">
+                <span class="logo">A</span>
+                <div>
+                    <div style="font-weight:700">Arlene — UI/UX</div>
+                    <div style="font-size:12px;color:var(--muted);margin-top:3px">Product-focused designer & front-end
+                        dev</div>
+                </div>
+            </a>
+
+            <nav aria-label="Main navigation">
+                <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" id="menuToggle">☰</button>
+                <div id="primary-nav" class="nav-links" role="menubar">
+                    <a href="#about" role="menuitem">About</a>
+                    <a href="#experience" role="menuitem">Experience</a>
+                    <a href="#projects" role="menuitem">Projects</a>
+                    <a href="#contact" role="menuitem">Contact</a>
+                    <a class="cta" href="#contact">Hire me</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Hero -->
+            <section class="hero" id="home">
+                <div class="intro">
+                    <h1>Hi — I'm Arlene, a UI/UX Developer.</h1>
+                    <p>I design and build user-friendly web interfaces with a focus on clarity and function. I enjoy
+                        turning ideas into interactive prototypes and learning how design and code work together to
+                        create smooth user experiences.</p>
+
+                    <div class="skills" aria-hidden="true">
+                        <span class="skill">Figma</span>
+                        <span class="skill">Design Systems</span>
+                        <span class="skill">User Research</span>
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">Accessibility</span>
+                    </div>
+
+                    <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+                        <a class="cta" href="#projects">View projects</a>
+                        <a style="color:var(--muted);text-decoration:none;font-weight:600" href="#contact">Contact</a>
+                    </div>
+                </div>
+
+                <aside class="profile-card" aria-labelledby="profile-name">
+                    <div class="profile-pic">
+                        <img src="profile.jpg" alt="Arlene Ann Marasigan" />
+                    </div>
+
+
+                    <div class="profile-meta">
+                        <div id="profile-name" style="font-weight:700">Arlene Ann Marasigan</div>
+                        <div class="meta-row">
+                            <span>UI/UX Developer</span>
+                            <span style="color:var(--muted)">Batangas, PH</span>
+                        </div>
+                        <p style="color:var(--muted);margin-top:10px">I’m a UI/UX enthusiast currently learning how to
+                            design and develop engaging user experiences from ideas to functional prototypes.</p>
+                    </div>
+                </aside>
+            </section>
+
+            <!-- About -->
+            <section id="about">
+                <h2 class="section-title">About</h2>
+                <div class="about-card" style="padding:14px;border-radius:12px;background:var(--card)">
+                    <p style="margin:0;color:var(--muted)">I’m a college student focusing on UI/UX design and front-end
+                        development. I’ve worked on several school and personal projects designing web and mobile
+                        interfaces. I enjoy turning ideas into practical, user-friendly designs and building them into
+                        working prototypes.</p>
+
+                    <ul style="margin-top:12px;color:var(--muted);padding-left:18px">
+                        <li>Design tools: Figma, FigJam</li>
+                        <li>Front-end: HTML, CSS (Flexbox, Grid), JavaScript (ES6+), responsive layouts</li>
+                        <li>Process: basic user research, wireframing, prototyping, usability testing</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Experience -->
+            <section id="experience">
+                <h2 class="section-title">Experience</h2>
+                <div class="timeline">
+                    <article class="job">
+                        <h3>Bachelor of Science in Information Technology</h3>
+                        <p class="muted">2023 — Present</p>
+                        <p>I’m currently studying IT and learning how to design and build websites. I work on school and
+                            personal projects that focus on creating clean layouts and improving user experience.</p>
+                    </article>
+
+                    <article class="job">
+                        <h3>Technical-Vocational-Livelihood/Information and Communication Technology</h3>
+                        <p class="muted">2021 — 2023</p>
+                        <p>I learned the basics of web design and development. I created simple web pages, practiced
+                            using design tools, and worked with classmates on small projects.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section id="projects">
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="projects-grid">
+                    <article class="project">
+                        <div class="thumb">Dashboard</div>
+                        <h4>Analytics Dashboard</h4>
+                        <p>Design system, data visualizations and responsive layout for an internal analytics product.
+                        </p>
+                        <div class="tags"><span class="tag">Figma</span><span class="tag">Design System</span><span
+                                class="tag">React (handoff)</span></div>
+                        <a href="#" onclick="openProject(event, 'proj-dashboard')">View case study →</a>
+                    </article>
+
+                    <article class="project">
+                        <div class="thumb">Mobile</div>
+                        <h4>Onboarding Flow</h4>
+                        <p>Redesigned onboarding to reduce drop-off. Created prototypes and ran usability tests.</p>
+                        <div class="tags"><span class="tag">Research</span><span class="tag">Prototype</span></div>
+                        <a href="#" onclick="openProject(event, 'proj-onboard')">View case study →</a>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Modal -->
+            <div id="projectModal" role="dialog" aria-hidden="true" aria-labelledby="projectTitle"
+                style="display:none;position:fixed;inset:0;z-index:50;align-items:center;justify-content:center;padding:20px">
+                <div
+                    style="max-width:900px;width:100%;background:linear-gradient(180deg,#071226, #041324);border-radius:12px;padding:18px;box-shadow:0 20px 60px rgba(2,6,23,0.7)">
+                    <button onclick="closeModal()" aria-label="Close"
+                        style="float:right;background:transparent;border:0;color:var(--muted);font-size:18px">✕</button>
+                    <h3 id="projectTitle">Project</h3>
+                    <p id="projectBody" style="color:var(--muted)"></p>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <section id="contact">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <p style="margin:0 0 10px;color:var(--muted)">Let’s connect! I’m always open to school projects,
+                            internships, or collaborations where I can learn, grow, and share ideas in tech and design.
+                        </p>
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+                            <div style="padding:10px;border-radius:10px;background:var(--glass)">
+                                <strong>Email</strong>
+                                <div style="color:var(--muted);font-size:13px;margin-top:6px">
+                                    arleneannmarasigan@gmail.com</div>
+                            </div>
+                            <div style="padding:10px;border-radius:10px;background:var(--glass)">
+                                <strong>Location</strong>
+                                <div style="color:var(--muted);font-size:13px;margin-top:6px">Batangas, Philippines
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">
+                            <a href="https://www.linkedin.com/in/arlene-ann-marasigan-3a6b35388/" target="_blank"
+                                rel="noopener noreferrer"
+                                style="display:flex;align-items:center;gap:8px;color:var(--muted);text-decoration:none;font-size:15px;">
+                                <i class="fab fa-linkedin" style="font-size:22px;"></i>
+                                <span>linkedin.com/in/arlene-ann-marasigan-3a6b35388</span>
+                            </a>
+
+                            <a href="https://github.com/Arlene-0929" target="_blank" rel="noopener noreferrer"
+                                style="display:flex;align-items:center;gap:8px;color:var(--muted);text-decoration:none;font-size:15px;">
+                                <i class="fab fa-github" style="font-size:22px;"></i>
+                                <span>github.com/yuichi0929</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form id="contactForm" class="contact-card" novalidate>
+                        <label class="sr-only" for="name">Name</label>
+                        <input id="name" name="name" type="text" placeholder="Your name" required />
+                        <label class="sr-only" for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@domain.com" required />
+                        <label class="sr-only" for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project"
+                            required></textarea>
+                        <button type="submit">Send message</button>
+                        <div id="formFeedback" role="status" style="margin-top:8px;color:var(--muted);font-size:13px">
+                        </div>
+                    </form>
+                </div>
+            </section>
+
+            <footer>
+                © <span id="year"></span> Arlene — UI/UX Developer · Built with HTML/CSS/JS
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
